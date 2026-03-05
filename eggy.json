@@ -1,0 +1,12 @@
+{
+    "projectName": "生存割草", 
+    "projectID": "69a8cc2285235f252c3a64d0", 
+    "serverPort": 18083, 
+    "syncEnabled": true, 
+    "excludePatterns": [
+        ".vscode", 
+        ".git", 
+        "EggyAPI.lua"
+    ], 
+    "version": "1.0.0"
+}
